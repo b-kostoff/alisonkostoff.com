@@ -321,7 +321,7 @@
       <h2>Gallery</h2>
       <p>Every piece begins with raw acrylic, layered and built up by hand until the surface has real depth &mdash; no mixed media, just paint pushed as far as it will go.</p>
     </div>
-    <div class="gallery-grid reveal">
+    <div class="gallery-grid">
       <div class="g-item g1" tabindex="0" role="button" aria-label="Enlarge artwork">
         <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-img="images/understory-small.txt" data-full="images/understory.txt" alt="Gold ginkgo leaves over deep green vine work, full piece on gallery wall" loading="lazy" width="1191" height="1400" loading="lazy" decoding="async">
         <div class="g-caption"><div class="g-title">Understory</div><div class="g-sub">Acrylic, raised surface</div></div>
@@ -452,7 +452,7 @@
 
   const io = new IntersectionObserver((entries) => {
     entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('in-view'); });
-  }, { threshold: 0.2 });
+  }, { threshold: 0, rootMargin: "0px 0px -40px 0px" });
   document.querySelectorAll('.reveal, .divider-line').forEach(el => io.observe(el));
 
   document.getElementById('year').textContent = new Date().getFullYear();
